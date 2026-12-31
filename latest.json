@@ -1,8 +1,8 @@
 {
- "code": 21,
- "name": "5.13",
- "file": "Optimus-5.13.apk",
- "size": 23670613,
- "sha256": "c4e043f9300be08f4cb321ef2de0122ec9a2138398c015788b220d9115091f42",
- "news": "Finds the best price for you, asks one short question at a time, always gives a link and says what to do next."
+ "code": 22,
+ "name": "5.14",
+ "file": "Optimus-5.14.apk",
+ "size": 23687057,
+ "sha256": "25102da3bab424b19ca0270e564092b58c0b0c7a5f4936cd2c8d8bc256428928",
+ "news": "One sentence is enough: Optimus fills in your town and what you used last time, shows it, and you can change it by voice."
 }
