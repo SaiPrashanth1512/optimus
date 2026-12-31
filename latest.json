@@ -1,8 +1,8 @@
 {
- "code": 19,
- "name": "5.11",
- "file": "Optimus-5.11.apk",
- "size": 23641821,
- "sha256": "963863bc5ab7b1e491c2861b1212d552bdf0e44b37f0ac2f1f964a1724ff0f1b",
- "news": "New versions now announce themselves with a pop-up."
+ "code": 20,
+ "name": "5.12",
+ "file": "Optimus-5.12.apk",
+ "size": 23658265,
+ "sha256": "6e54a541422baa0eca937ae1982ec743860fbde55974346f34b1cd467611f0bf",
+ "news": "Understands more travel and movie sentences, lowest price first, safer yes for risky steps, a backup, a list of what I did, and erase everything."
 }
