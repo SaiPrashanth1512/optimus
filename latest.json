@@ -1,8 +1,8 @@
 {
- "code": 20,
- "name": "5.12",
- "file": "Optimus-5.12.apk",
- "size": 23658265,
- "sha256": "6e54a541422baa0eca937ae1982ec743860fbde55974346f34b1cd467611f0bf",
- "news": "Understands more travel and movie sentences, lowest price first, safer yes for risky steps, a backup, a list of what I did, and erase everything."
+ "code": 21,
+ "name": "5.13",
+ "file": "Optimus-5.13.apk",
+ "size": 23670613,
+ "sha256": "c4e043f9300be08f4cb321ef2de0122ec9a2138398c015788b220d9115091f42",
+ "news": "Finds the best price for you, asks one short question at a time, always gives a link and says what to do next."
 }
